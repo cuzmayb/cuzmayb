@@ -19,11 +19,6 @@
 - **[TGV 구리 충전](https://cuzmayb.com/projects/tgv-copper-filling)**: 전해도금에 초음파 교반을 더해 void 없이 채우는 조건을 찾고, 도금 시간을 12시간에서 11시간으로 줄였습니다.
 - **[Still Cool](https://cuzmayb.com/projects/smart-still-cool)**: 전기 없이 증발로 식히는 Pot-in-Pot 냉장고를 설계해 2025 SMART 적정기술 대회 Incentive Prize를 받았습니다.
 
-## 저장소
-
-- [cuzmayb-site](https://github.com/cuzmayb/cuzmayb-site): 사이트 코드. 프로젝트 내용과 출처는 사이트에 있습니다.
-- [letuin-retro](https://github.com/cuzmayb/letuin-retro): 렛유인 KDT 공정설비 9기 주차별 회고.
-
 ## 연락
 
 [사이트](https://cuzmayb.com) · [English](https://cuzmayb.com/en) · [이력서](https://cuzmayb.com/resume) · [LinkedIn](https://www.linkedin.com/in/cuzmayb) · cuzmayb@gmail.com
