@@ -1,26 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
   <title id="t">cuzmayb: Hyojun Jung, semiconductor packaging</title>
-  <desc id="d">A stack of four dies, one per project: HBM void inspection, GPU-HBM signal integrity, TGV copper fill, ALD and ALE. Next to it the name cuzmayb and Hyojun Jung.</desc>
-  <rect width="1200" height="360" rx="20" fill="#ffffff"/>
-  <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="none" stroke="#dfe2e8"/>
+  <desc id="d">Concept cross-section of a stacked package: a GPU and an HBM stack on an interposer and a glass substrate. Four numbered markers show where the problems sit. 1 a void in a bonding layer, 2 the water channel between the chips, 3 the signal line under the channel, 4 a via.</desc>
+  <rect width="1200" height="420" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="16" fill="none" stroke="#e2e2e2"/>
 
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
-    <text x="80" y="150" font-size="84" font-weight="700" letter-spacing="-3" fill="#13213c">cuzmayb</text>
-    <text x="82" y="204" font-size="30" font-weight="600" fill="#13213c">정효준 Hyojun Jung</text>
-    <text x="82" y="248" font-size="22" fill="#5b6478">Semiconductor packaging · materials &amp; process</text>
-    <text x="82" y="282" font-size="20" fill="#5b6478">Hanyang Univ. ERICA · Feb 2027</text>
-  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+    <!-- left: the stacked-die mark from the site, the name, the four problems -->
+    <g id="mark" transform="translate(64 44) scale(2)" fill="#e2062c">
+      <rect x="3" y="17" width="18" height="3.2" rx="0.8"/>
+      <rect x="4" y="12.5" width="16" height="3.2" rx="0.8" opacity="0.86"/>
+      <rect x="5" y="8" width="14" height="3.2" rx="0.8" opacity="0.72"/>
+      <rect x="6" y="3.5" width="12" height="3.2" rx="0.8" opacity="0.58"/>
+    </g>
+    <text x="126" y="78" font-size="20" fill="#555555">Semiconductor packaging</text>
+    <text x="60" y="172" font-size="80" font-weight="700" letter-spacing="-3" fill="#111111">cuzmayb</text>
+    <text x="64" y="214" font-size="26" font-weight="600" fill="#111111">정효준 Hyojun Jung</text>
+    <g id="problems">
+      <circle cx="78" cy="263" r="13" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="78" y="269.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+      <text x="104" y="270" font-size="22" fill="#111111">Voids in the bonding layers</text>
+      <circle cx="78" cy="300" r="13" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="78" y="306.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+      <text x="104" y="307" font-size="22" fill="#111111">Heat between the chips</text>
+      <circle cx="78" cy="337" r="13" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="78" y="343.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+      <text x="104" y="344" font-size="22" fill="#111111">Signal loss under the channel</text>
+      <circle cx="78" cy="374" r="13" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="78" y="380.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+      <text x="104" y="381" font-size="22" fill="#111111">Coating and filling deep vias</text>
+    </g>
 
-  <!-- stacked-die mark from the site, one die per project, newest on top -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" text-anchor="middle">
-    <rect x="802" y="66" width="236" height="48" rx="10" fill="#efc3ca"/>
-    <text x="920" y="97" fill="#13213c">HBM void · Zth(t)</text>
-    <rect x="776" y="126" width="288" height="48" rx="10" fill="#e48a98"/>
-    <text x="920" y="157" fill="#13213c">GPU-HBM SI · HFSS</text>
-    <rect x="750" y="186" width="340" height="48" rx="10" fill="#d4384f"/>
-    <text x="920" y="217" fill="#ffffff">TGV Cu fill · 12 → 11 h</text>
-    <rect x="724" y="246" width="392" height="48" rx="10" fill="#c8102e"/>
-    <text x="920" y="277" fill="#ffffff">ALD / ALE · TSV</text>
+    <!-- right: concept cross-section of a stacked package, no dimensions or scale -->
+    <g id="section">
+      <rect x="770" y="96" width="88" height="152" fill="#f5f5f5" stroke="#c4c4c4"/>  <!-- molding compound -->
+      <rect x="540" y="96" width="230" height="152" fill="#111111"/>
+      <text x="655" y="181" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">GPU</text>
+      <!-- HBM: DRAM dies on a base die, bonding layers in between -->
+      <rect x="838" y="224" width="278" height="24" fill="#555555"/>
+      <rect x="858" y="96" width="238" height="26" fill="#111111"/>
+      <rect x="858" y="130" width="238" height="26" fill="#111111"/>
+      <rect x="858" y="164" width="238" height="26" fill="#111111"/>
+      <rect x="858" y="198" width="238" height="26" fill="#111111"/>
+      <rect x="858" y="122" width="238" height="8" fill="#c4c4c4"/>
+      <rect x="858" y="156" width="238" height="8" fill="#c4c4c4"/>
+      <rect x="858" y="190" width="238" height="8" fill="#c4c4c4"/>
+      <rect x="930" y="156" width="64" height="8" fill="#ffffff"/>  <!-- void -->
+      <path d="M886 96V224M1068 96V224" stroke="#ffffff" stroke-width="2" opacity="0.4"/>  <!-- TSV -->
+      <text x="977" y="116" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">HBM</text>
+      <rect x="838" y="156" width="20" height="68" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>  <!-- water channel on the base-die ledge -->
+      <g fill="#555555">  <!-- micro bumps -->
+        <circle cx="556" cy="254" r="4"/><circle cx="574" cy="254" r="4"/><circle cx="592" cy="254" r="4"/><circle cx="610" cy="254" r="4"/><circle cx="628" cy="254" r="4"/><circle cx="646" cy="254" r="4"/><circle cx="664" cy="254" r="4"/><circle cx="682" cy="254" r="4"/><circle cx="700" cy="254" r="4"/><circle cx="718" cy="254" r="4"/><circle cx="736" cy="254" r="4"/><circle cx="754" cy="254" r="4"/>
+        <circle cx="852" cy="254" r="4"/><circle cx="870" cy="254" r="4"/><circle cx="888" cy="254" r="4"/><circle cx="906" cy="254" r="4"/><circle cx="924" cy="254" r="4"/><circle cx="942" cy="254" r="4"/><circle cx="960" cy="254" r="4"/><circle cx="978" cy="254" r="4"/><circle cx="996" cy="254" r="4"/><circle cx="1014" cy="254" r="4"/><circle cx="1032" cy="254" r="4"/><circle cx="1050" cy="254" r="4"/><circle cx="1068" cy="254" r="4"/><circle cx="1086" cy="254" r="4"/><circle cx="1104" cy="254" r="4"/>
+      </g>
+      <rect x="520" y="260" width="616" height="36" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <path d="M700 260V272H990V260" fill="none" stroke="#111111" stroke-width="2.5"/>  <!-- GPU-HBM signal line -->
+      <text x="536" y="285" font-size="18" fill="#555555">Interposer</text>
+      <g fill="#555555">
+        <circle cx="548" cy="303" r="5"/><circle cx="588" cy="303" r="5"/><circle cx="628" cy="303" r="5"/><circle cx="668" cy="303" r="5"/><circle cx="708" cy="303" r="5"/><circle cx="748" cy="303" r="5"/><circle cx="788" cy="303" r="5"/><circle cx="828" cy="303" r="5"/><circle cx="868" cy="303" r="5"/><circle cx="908" cy="303" r="5"/><circle cx="948" cy="303" r="5"/><circle cx="988" cy="303" r="5"/><circle cx="1028" cy="303" r="5"/><circle cx="1068" cy="303" r="5"/><circle cx="1108" cy="303" r="5"/>
+      </g>
+      <rect x="520" y="310" width="616" height="44" fill="#f5f5f5" stroke="#c4c4c4"/>
+      <g fill="#111111">  <!-- TGVs: wide at the entrance, narrow in the middle -->
+        <polygon points="752,310 768,310 764.5,332 768,354 752,354 755.5,332"/>
+        <polygon points="832,310 848,310 844.5,332 848,354 832,354 835.5,332"/>
+        <polygon points="912,310 928,310 924.5,332 928,354 912,354 915.5,332"/>
+        <polygon points="992,310 1008,310 1004.5,332 1008,354 992,354 995.5,332"/>
+        <polygon points="1072,310 1088,310 1084.5,332 1088,354 1072,354 1075.5,332"/>
+      </g>
+      <ellipse cx="920" cy="332" rx="2.2" ry="9" fill="#ffffff"/>  <!-- a via that did not fill -->
+      <text x="536" y="339" font-size="18" fill="#555555">Glass substrate</text>
+      <circle cx="1022" cy="160" r="14" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="1022" y="166.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+      <circle cx="812" cy="190" r="14" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="812" y="196.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+      <circle cx="812" cy="278" r="14" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="812" y="284.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+      <circle cx="960" cy="332" r="14" fill="#e2062c" stroke="#ffffff" stroke-width="2.5"/><text x="960" y="338.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+      <text x="520" y="390" font-size="18" fill="#555555">Concept section of a stacked package, not to scale</text>
+    </g>
   </g>
-  <rect x="704" y="306" width="432" height="6" rx="3" fill="#13213c"/>
 </svg>
