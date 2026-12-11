@@ -24,6 +24,6 @@
 [사이트](https://cuzmayb.com) · [English](https://cuzmayb.com/en) · [이력서](https://cuzmayb.com/resume) · [LinkedIn](https://www.linkedin.com/in/cuzmayb) · cuzmayb@gmail.com
 
 <!--
-owner: cuzmayb. last reviewed: 2026-12-01.
+owner: cuzmayb. last reviewed: 2026-12-11.
 review when: 새 프로젝트를 사이트에 올릴 때, 공모전 결과 발표, HFSS 비교 완료, 졸업이나 취업.
 -->
